@@ -16,6 +16,10 @@ An unofficial English translation patch for **Kaite Shabette Hajimeyou! Monster 
 
 Apply every update to the original Japanese ROM. Restart the emulator after updating: older save states can retain old text and code. Back up your saves. No Python or translation tools are needed to play.
 
+## English screenshots
+
+<a href="screenshots/arrival-in-borgan.png"><img src="screenshots/arrival-in-borgan.png" alt="Arrival in Borgan" width="31%"></a> <a href="screenshots/city-map.png"><img src="screenshots/city-map.png" alt="City map" width="31%"></a> <a href="screenshots/monster-battle-association.png"><img src="screenshots/monster-battle-association.png" alt="Monster Battle Association" width="31%"></a>
+
 ## Included
 
 - Reviewed English for all 860 nonempty event-script entries and 499 system/menu messages outside the encyclopedia and debug text.
